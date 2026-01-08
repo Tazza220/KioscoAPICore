@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|c:\\users\\rodrigo\\source\\repos\\kioscoapi\\kioscoapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|solutionrelative:kioscoapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|c:\\users\\rodrigo\\source\\repos\\kioscoapi\\kioscoapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|solutionrelative:kioscoapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|c:\\users\\rodrigo\\source\\repos\\kioscoapi\\kioscoapi\\controllers\\configcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|solutionrelative:kioscoapi\\controllers\\configcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|c:\\users\\rodrigo\\source\\repos\\kioscoapi\\kioscoapi\\migrations\\20260103015601_se agrega appconfig para configuraciones de logo y nombre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|solutionrelative:kioscoapi\\migrations\\20260103015601_se agrega appconfig para configuraciones de logo y nombre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|c:\\users\\rodrigo\\source\\repos\\kioscoapi\\kioscoapi\\models\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|solutionrelative:kioscoapi\\models\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|c:\\users\\rodrigo\\source\\repos\\kioscoapi\\kioscoapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|solutionrelative:kioscoapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|c:\\users\\rodrigo\\source\\repos\\kioscoapi\\kioscoapi\\controllers\\cajacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|solutionrelative:kioscoapi\\controllers\\cajacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|c:\\users\\rodrigo\\source\\repos\\kioscoapi\\kioscoapi\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|solutionrelative:kioscoapi\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|c:\\users\\rodrigo\\source\\repos\\kioscoapi\\kioscoapi\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|solutionrelative:kioscoapi\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|c:\\users\\rodrigo\\source\\repos\\kioscoapi\\kioscoapi\\models\\dtos\\cajadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|solutionrelative:kioscoapi\\models\\dtos\\cajadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|c:\\users\\rodrigo\\source\\repos\\kioscoapi\\kioscoapi\\models\\caja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|solutionrelative:kioscoapi\\models\\caja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|c:\\users\\rodrigo\\source\\repos\\kioscoapi\\kioscoapi\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88450B9A-2430-47ED-AC47-2D034DF22214}|KioscoAPI\\KioscoAPI.csproj|solutionrelative:kioscoapi\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260103015601_Se agrega AppConfig para configuraciones de logo y nombre.cs",
+              "DocumentMoniker": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Migrations\\20260103015601_Se agrega AppConfig para configuraciones de logo y nombre.cs",
+              "RelativeDocumentMoniker": "KioscoAPI\\Migrations\\20260103015601_Se agrega AppConfig para configuraciones de logo y nombre.cs",
+              "ToolTip": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Migrations\\20260103015601_Se agrega AppConfig para configuraciones de logo y nombre.cs",
+              "RelativeToolTip": "KioscoAPI\\Migrations\\20260103015601_Se agrega AppConfig para configuraciones de logo y nombre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T01:56:01.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "KioscoAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "KioscoAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA3wBUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T01:39:30.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Models\\AppConfig.cs",
+              "RelativeDocumentMoniker": "KioscoAPI\\Models\\AppConfig.cs",
+              "ToolTip": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Models\\AppConfig.cs",
+              "RelativeToolTip": "KioscoAPI\\Models\\AppConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T01:36:31.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConfigController.cs",
+              "DocumentMoniker": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Controllers\\ConfigController.cs",
+              "RelativeDocumentMoniker": "KioscoAPI\\Controllers\\ConfigController.cs",
+              "ToolTip": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Controllers\\ConfigController.cs",
+              "RelativeToolTip": "KioscoAPI\\Controllers\\ConfigController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAlwBUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T01:29:14.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VentasController.cs",
+              "DocumentMoniker": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Controllers\\VentasController.cs",
+              "RelativeDocumentMoniker": "KioscoAPI\\Controllers\\VentasController.cs",
+              "ToolTip": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Controllers\\VentasController.cs",
+              "RelativeToolTip": "KioscoAPI\\Controllers\\VentasController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAYwCQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T00:43:15.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "KioscoAPI\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "KioscoAPI\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T00:40:17.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Program.cs",
+              "RelativeDocumentMoniker": "KioscoAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Program.cs",
+              "RelativeToolTip": "KioscoAPI\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T23:35:00.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "KioscoAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\appsettings.json",
+              "RelativeToolTip": "KioscoAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-29T23:27:38.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Caja.cs",
+              "DocumentMoniker": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Models\\Caja.cs",
+              "RelativeDocumentMoniker": "KioscoAPI\\Models\\Caja.cs",
+              "ToolTip": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Models\\Caja.cs",
+              "RelativeToolTip": "KioscoAPI\\Models\\Caja.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAArwBAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T17:07:43.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CajaDto.cs",
+              "DocumentMoniker": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Models\\DTOs\\CajaDto.cs",
+              "RelativeDocumentMoniker": "KioscoAPI\\Models\\DTOs\\CajaDto.cs",
+              "ToolTip": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Models\\DTOs\\CajaDto.cs",
+              "RelativeToolTip": "KioscoAPI\\Models\\DTOs\\CajaDto.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwEkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T17:05:31.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CajaController.cs",
+              "DocumentMoniker": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Controllers\\CajaController.cs",
+              "RelativeDocumentMoniker": "KioscoAPI\\Controllers\\CajaController.cs",
+              "ToolTip": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Controllers\\CajaController.cs",
+              "RelativeToolTip": "KioscoAPI\\Controllers\\CajaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T17:04:37.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "KioscoAPI\\Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\Rodrigo\\source\\repos\\KioscoAPI\\KioscoAPI\\Models\\Producto.cs",
+              "RelativeToolTip": "KioscoAPI\\Models\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T14:38:02.803Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
